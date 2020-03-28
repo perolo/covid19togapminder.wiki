@@ -8,6 +8,6 @@ Example:
 * Line Missing: Country-Canada
 
 ## Create Population Normalized Data
-Calculated as a normalized Data in parts per million 
-Only the countries in https://github.com/perolo/covid19togapminder/blob/master/Population.dat are used
+Calculated as a normalized Data in parts per million.
+Only the countries in https://github.com/perolo/covid19togapminder/blob/master/Population.dat are used.
 * Population Normalized: Death
