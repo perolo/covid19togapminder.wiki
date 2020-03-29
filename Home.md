@@ -2,6 +2,8 @@
 
 This utility converts the csv-files in the https://github.com/CSSEGISandData/COVID-19/tree/master/csse_covid_19_data/csse_covid_19_time_series into a file that may be imported into Gapminder(https://www.gapminder.org/) Offline Tool.
 
+Data also imports OK into Excel if "Text to columns" is used.
+
 ## Commandline;
 /covid19togapminder.exe -dir=COVID-19/csse_covid_19_data/csse_covid_19_time_series/ -out=test.csv
 
