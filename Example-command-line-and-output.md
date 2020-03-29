@@ -1,10 +1,12 @@
 
 Command
+
 `
  go run covid19togapminder.go -dir=/c/Corona/COVID-19/csse_covid_19_data/csse_covid_19_time_series/ -out=./example/gapminder.csv
 `
 
 Log output
+
 `
 Convert Files
   time_series_covid19_confirmed_global.csv
