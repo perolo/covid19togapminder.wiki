@@ -11,7 +11,9 @@ Data also imports OK into Excel if "Text to columns" is used.
 -US=true, option to generate US or world data, default false
 
 US datafile more than 6k lines!
+
 Merging all data to one file makes gapminder slow and difficult to use.
+
 Added option to switch between US and World data.
 
 ## Example graph:
