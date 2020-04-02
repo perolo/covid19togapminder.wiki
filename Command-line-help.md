@@ -4,20 +4,20 @@
 
 `  -US`
 
-        set to true if electing US data, default false
+`        set to true if electing US data, default false`
 
-  -dir string
+`  -dir string`
 
-        a directory where all csv-files will be converted (default ".")
+`        a directory where all csv-files will be converted (default ".")`
 
-  -out string
+`  -out string`
 
-        an output filename (default "tst.csv")
+`        an output filename (default "tst.csv")`
 
-  -subset string
+`  -subset string`
 
-        Only extract subset of data with regexp
+`        Only extract subset of data with regexp`
 
-`
+
 
 ***
