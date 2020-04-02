@@ -1,9 +1,9 @@
-`$ go run covid19togapminder.go -h
-
-Usage of covid19togapminder.exe:
-
-  -US
-
+`$ go run covid19togapminder.go -h`
+``
+`Usage of covid19togapminder.exe:`
+``
+`  -US`
+``
         set to true if electing US data, default false
 
   -dir string
